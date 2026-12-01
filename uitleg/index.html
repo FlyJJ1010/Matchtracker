@@ -67,7 +67,7 @@
                         <span class="tag-android">Alleen Android-app (in test)</span>
                     </li>
                 </ul>
-                <p class="mt-3 text-sm text-slate-400 leading-relaxed">Dat zijn Pro (geen advertenties en meerdere teams) en het fluitsignaal bij een uitgeschakeld scherm. Op de iPhone kan de webapp ook niet trillen; zie <a href="#beperkingen" class="text-brand-400 underline underline-offset-2">Beperkingen</a>.</p>
+                <p class="mt-3 text-sm text-slate-400 leading-relaxed">Dat zijn Pro (geen advertenties en meerdere teams) en het fluitsignaal en de herinnering na de rust bij een uitgeschakeld scherm. Op de iPhone kan de webapp ook niet trillen; zie <a href="#beperkingen" class="text-brand-400 underline underline-offset-2">Beperkingen</a>.</p>
             </section>
 
             <!-- Alles optioneel, op je toestel, geen account -->
@@ -106,12 +106,15 @@
             <div class="prose-mt">
                 <h2 id="starten">Snel starten</h2>
                 <ol>
-                    <li>Kies rechtsboven je sport: <strong>Voetbal</strong> (standaard 2 helften van 45 minuten) of <strong>Hockey</strong> (standaard 4 kwarten van 17,5 minuut).</li>
-                    <li>Pas zo nodig <strong>2 helften</strong> of <strong>4 kwarten</strong> en het aantal minuten per helft of kwart aan.</li>
-                    <li>Vul eventueel de teamnamen in bij het scorebord. Je kunt ook een team uit <a href="#mijn-team">Mijn team</a> kiezen.</li>
-                    <li>Druk op <strong>Start</strong> bij de aftrap.</li>
+                    <li>Kies rechtsboven de sport: <strong>Voetbal</strong> (standaard 2 helften van 45 minuten) of <strong>Hockey</strong> (standaard 4 kwarten van 17,5 minuut).</li>
+                    <li>Kies <strong>helften</strong> of <strong>kwarten</strong> en vul de speeltijd in. Ook de <a href="#rust">rusttijd</a> stel je hier in.</li>
+                    <li>Tik op een teamnaam om die aan te passen, of kies je team uit <a href="#mijn-team">Mijn team</a>.</li>
+                    <li>Tik op <strong>Start</strong> op het moment dat de wedstrijd begint.</li>
+                    <li>Houd doelpunten en kaarten bij met de knoppen bij het scorebord.</li>
+                    <li>Deel de stand of de samenvatting met je team (zie <a href="#update-delen">Update delen</a> en <a href="#delen">delen</a>).</li>
                 </ol>
                 <p>Meer is niet nodig. Teams, spelers, rugnummers en het soort doelpunt kun je invullen, maar het hoeft nooit.</p>
+                <p>Deze uitleg zie je in de app de eerste keer, en later via het tandwiel → <strong>Uitleg</strong>.</p>
             </div>
 
             <!-- advertentie uitleg-1 --><!-- /advertentie uitleg-1 -->
@@ -179,10 +182,12 @@
                 </div>
             </details>
 
-            <details class="faq">
+            <details class="faq" id="rust">
                 <summary>Hoe werkt de rust?</summary>
                 <div>
-                    <p>Druk onder de klok op <strong>Start rust (na 1e helft)</strong>. Bij hockey heet dit <strong>Start kwartpauze</strong>. De klok stopt, de gespeelde tijd van die helft wordt vastgelegd en de rustduur gaat lopen.</p>
+                    <p>Naast de speeltijd stel je de rusttijd in: <strong>Rust (min)</strong>, standaard 15 bij voetbal en 10 bij hockey, en bij kwarten ook <strong>Kwartpauze (min)</strong>, standaard 2. Met 0 krijg je geen herinnering.</p>
+                    <p>Druk onder de klok op de rustknop, bijvoorbeeld <strong>Start Rust (15 min)</strong>. Bij kwarten komt na het 1e en het 3e kwart een kwartpauze (<strong>Start Kwartpauze (2 min)</strong>) en na het 2e kwart de rust. De klok stopt, de gespeelde tijd van die periode wordt vastgelegd en de rustduur gaat lopen.</p>
+                    <p>Is de ingestelde tijd voorbij, dan staat er <strong>Rust voorbij</strong> (of <strong>Kwartpauze voorbij</strong>) en klinkt hetzelfde signaal als bij het einde van de speeltijd. De rust loopt door tot jij de volgende periode start.</p>
                     <p>Na de rust druk je op <strong>Start 2e helft</strong> (of het volgende kwart). De rust stopt en de klok van de nieuwe periode begint meteen te lopen. De rustduur komt in het wedstrijdboek.</p>
                 </div>
             </details>
@@ -247,6 +252,7 @@
                         <li><span class="tag-android">Alleen Android-app (in test)</span><br>Het fluitsignaal kan ook klinken als het scherm uit is. Zet het daarvoor één keer klaar via het tandwiel → <strong>Fluitsignaal klaarzetten</strong>.</li>
                         <li><strong>Webapp:</strong> het signaal klinkt alleen als het scherm aan staat en de app open is. Op de iPhone trilt de telefoon niet. Zie <a href="#beperkingen">Beperkingen</a>.</li>
                     </ul>
+                    <p>Hetzelfde geldt voor de <a href="#rust">herinnering na de rust</a>: in de Android-app ook met het scherm uit, in de webapp alleen met het scherm aan en de app open.</p>
                 </div>
             </details>
 
@@ -398,6 +404,15 @@
                 </div>
             </details>
 
+            <details class="faq" id="update-delen">
+                <summary>Kan ik tijdens de wedstrijd de stand delen? (Update delen)</summary>
+                <div>
+                    <p>Ja. Tijdens de wedstrijd en in de rust staat onder het scorebord de knop <strong>Update delen</strong>. Je kunt een korte toelichting typen (maximaal 80 tekens) en kiest dan <strong>Delen als afbeelding</strong> of <strong>Delen als tekst</strong>. De afbeelding heeft het label <strong>Tussenstand</strong>.</p>
+                    <p>De klok loopt gewoon door en er komt niets in het wedstrijdboek. De toelichting blijft staan tot je hem wist of de wedstrijd eindigt.</p>
+                    <p>In de webapp gaat het via het deelmenu van je browser; heeft je browser geen deelmenu, dan wordt het bestand op je toestel opgeslagen.</p>
+                </div>
+            </details>
+
             <details class="faq">
                 <summary>Komen mijn wedstrijden uit de Android-app ook in de webapp?</summary>
                 <div>
@@ -423,7 +438,7 @@
             <details class="faq">
                 <summary><span>Wat is gratis?<span class="tag-android">Alleen Android-app (in test)</span></span></summary>
                 <div>
-                    <p>Alles op deze pagina behalve wat hierboven bij Pro staat: de klok, rust en onderbrekingen, doelpunten met details, kaarten en de tijdstraf-timer, de samenvatting, delen als afbeelding en als tekst, en <strong>één team</strong> in Mijn team. De gratis versie toont advertenties.</p>
+                    <p>Alles op deze pagina behalve wat hierboven bij Pro staat: de klok, rust en onderbrekingen, de rusttijd met herinnering, doelpunten met details, kaarten en de tijdstraf-timer, de samenvatting, delen als afbeelding en als tekst, Update delen, en <strong>één team</strong> in Mijn team. De gratis versie toont advertenties.</p>
                     <p>Heb je geen Pro meer, dan blijven al je teams en wedstrijden gewoon staan en bruikbaar. Alleen een nieuw team toevoegen vraagt dan weer om Pro.</p>
                     <p>De webapp heeft geen Pro en geen aankopen. Je gebruikt er alles op deze pagina, met één team in Mijn team.</p>
                 </div>
@@ -472,7 +487,7 @@
                 <summary>Ik heb een Android-telefoon. Kan ik de webapp ook gebruiken?</summary>
                 <div>
                     <p>Ja. De Android-app is nu in test en nog niet te downloaden in Google Play. Tot die tijd werkt de webapp ook op Android.</p>
-                    <p>De Android-app kan straks iets meer: een fluitsignaal bij een uitgeschakeld scherm, en met Pro meerdere teams en geen advertenties. Die functies hebben het label <span class="tag-android !mt-0">Alleen Android-app (in test)</span>. We raden Android-gebruikers de app uit Google Play aan zodra die beschikbaar is.</p>
+                    <p>De Android-app kan straks iets meer: een fluitsignaal en een herinnering na de rust bij een uitgeschakeld scherm, en met Pro meerdere teams en geen advertenties. Die functies hebben het label <span class="tag-android !mt-0">Alleen Android-app (in test)</span>. We raden Android-gebruikers de app uit Google Play aan zodra die beschikbaar is.</p>
                 </div>
             </details>
 
@@ -485,7 +500,7 @@
                 </p>
                 <ul class="list-disc pl-5 space-y-2 text-slate-300">
                     <li><strong class="text-white">De tijd blijft wél juist.</strong> De klok rekent met de systeemtijd, ook als het scherm uitgaat.</li>
-                    <li><strong class="text-white">Het eindsignaal klinkt alleen met het scherm aan</strong> en de app open. Staat het scherm uit of is de app op de achtergrond op het moment dat de tijd om is, dan klinkt er geen fluit. De regel in het wedstrijdboek komt er wel.</li>
+                    <li><strong class="text-white">Het eindsignaal klinkt alleen met het scherm aan</strong> en de app open. Staat het scherm uit of is de app op de achtergrond op het moment dat de tijd om is, dan klinkt er geen fluit. De regel in het wedstrijdboek komt er wel. Dat geldt ook voor het signaal aan het einde van de rust.</li>
                     <li><strong class="text-white">Zet de stille-modusknop van je iPhone uit.</strong> Die schakelaar aan de zijkant kan het geluid dempen. Zet ook het volume hoog genoeg.</li>
                     <li><strong class="text-white">Tik na het openen eerst op Start</strong> (of een andere knop). iOS laat een website pas geluid maken na een aanraking.</li>
                     <li><strong class="text-white">Trillen werkt niet.</strong> Safari op de iPhone laat websites en webapps niet trillen. Trillen bij het eindsignaal kan wel in de Android-app. <span class="tag-android">Alleen Android-app (in test)</span></li>
