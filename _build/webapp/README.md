@@ -9,7 +9,7 @@ Deze map wordt niet gepubliceerd (Jekyll slaat mappen met `_` over).
    → bouwt de webversie en zet hem in `/app/`.
 
 Wat de webbuild doet, zonder de app-code (`src/`) aan te passen:
-- `stubs/`: vervangt Capacitor, AdMob, Billing, meldingen, KeepAwake en Preferences door lege
+- `stubs/`: vervangt Capacitor, AdMob, Billing, meldingen, KeepAwake, Preferences en App (terugknop) door lege
   web-varianten. De app kiest dan zelf haar browserpad (localStorage, WebAudio, delen/download).
 - `web-platform.js`: `window.MT_PLATFORM = "web"`, geluid ontgrendelen bij een tik (iOS),
   "Scherm aan houden" via de Wake Lock API (schakelaar verborgen als de browser dat niet kan).

@@ -221,7 +221,7 @@ export default {
   resolve: {
     alias: [
       { find: /^@capacitor\/core$/, replacement: stub('capacitor-core.js') },
-      { find: /^@capacitor\/(preferences|local-notifications|browser)$/, replacement: stub('native-plugins.js') },
+      { find: /^@capacitor\/(preferences|local-notifications|browser|app)$/, replacement: stub('native-plugins.js') },
       { find: /^@capacitor-community\/keep-awake$/, replacement: stub('native-plugins.js') },
       { find: /^@capacitor-community\/admob$/, replacement: stub('admob.js') },
       // @capacitor/splash-screen blijft zoals in de app (op het web doet hide() al niets).
