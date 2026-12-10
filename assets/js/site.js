@@ -3,9 +3,9 @@
 // ook oudere browsers alles uitvoeren. Elk onderdeel staat apart in try/catch: een fout in één onderdeel
 // laat de rest van de pagina werken. Zonder script blijft de veilige standaard in de HTML staan.
 
-// Zet op true zodra MatchTracker publiek in Google Play staat. Dan wordt de Play-knop overal een
-// echte link (homepage en /start/) en op Android op /start/ de hoofdknop.
-var PLAY_LIVE = false;
+// MatchTracker staat publiek in Google Play (3.4.1, december 2026). Met true is de Play-knop overal een
+// echte link (homepage en /start/) en op Android op /start/ de hoofdknop. Met false weer "binnenkort".
+var PLAY_LIVE = true;
 var PLAY_URL = 'https://play.google.com/store/apps/details?id=nl.matchtracker.app';
 
 function mtTry(name, fn) {
@@ -58,7 +58,7 @@ function mtSetupHome() {
   var iosInstructions = document.getElementById('ios-instructions');
 
   if (PLAY_LIVE) {
-    // "Binnenkort op Google Play" wordt een echte link.
+    // Staat de knop in de HTML nog als "Binnenkort op Google Play", dan wordt hij hier een echte link.
     var link = document.createElement('a');
     link.href = PLAY_URL;
     link.id = 'btn-android';
