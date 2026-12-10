@@ -12,7 +12,7 @@ const MAP = {
   'scherm-klok': 'voetbal-tijdvak.png',
   'scherm-doelpunt-details': 'voetbal-doelpuntpaneel.png',
   'scherm-tijdstraf': 'hockey-tijdvak.png',
-  'scherm-opslaan-verwijderen': 'voetbal-opslaan-of-verwijderen.png',
+  'scherm-nieuwe-wedstrijd': 'voetbal-nieuwe-wedstrijd.png',
   'scherm-samenvatting': 'voetbal-samenvatting.png',
   'deel-afbeelding': 'voetbal-afbeelding.png',
 };

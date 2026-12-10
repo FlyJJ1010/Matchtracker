@@ -146,13 +146,14 @@
             <details class="faq">
                 <summary>Hoe zet ik de klok stil? (Onderbreking en Ga verder)</summary>
                 <div>
-                    <p>De klok heeft één grote knop: <strong>Start</strong>, tijdens het spel <strong>Onderbreking</strong> en daarna <strong>Ga verder</strong>.</p>
+                    <p>De klok heeft één grote knop die meeverandert met de wedstrijd: <strong>Start</strong>, tijdens het spel <strong>Onderbreking</strong> en daarna <strong>Ga verder</strong>. In de rust heet hij <strong>Start 2e Helft</strong> (bij hockey <strong>Start 2e Kwart</strong>, <strong>Start 3e Kwart</strong> enzovoort) en na het einde <strong>Nieuwe wedstrijd</strong>.</p>
+                    <p>Tik je per ongeluk twee keer snel achter elkaar, dan telt de tweede tik niet. Zo zet je de klok niet meteen weer stil.</p>
                     <ul>
                         <li><strong>Onderbreking</strong>: de klok staat stil, bijvoorbeeld bij een blessure of onweer. Het wedstrijdboek noteert het begin, met kloktijd en speelminuut.</li>
                         <li><strong>Ga verder</strong>: de klok loopt verder. Het wedstrijdboek noteert wanneer het spel is hervat en hoe lang de onderbreking duurde.</li>
                     </ul>
                     <p>Het totaal van alle onderbrekingen zie je in de samenvatting en bij de bewaarde wedstrijd.</p>
-                    <p><strong>Tijd Reset</strong> staat rechtsboven in het Tijd-vak, net als <strong>Score Reset</strong> bij het scorebord. Tijd Reset zet alleen de klok van de huidige helft of het huidige kwart terug op 00:00; de stand van de wedstrijd verandert niet en er wordt niets opgeslagen. Na Einde wedstrijd of een staking werkt Tijd Reset niet meer.</p>
+                    <p><strong>Tijd Reset</strong> staat rechtsboven in het Tijd-vak, net als <strong>Score Reset</strong> bij het scorebord. Na een bevestiging zet Tijd Reset alleen de klok van de huidige helft of het huidige kwart terug op 00:00; de stand van de wedstrijd verandert niet en er wordt niets opgeslagen. In de rust of kwartpauze, en na Einde wedstrijd of een staking, werkt Tijd Reset niet.</p>
                     <figure class="my-4 max-w-xs mx-auto">
                         <img src="/assets/img/app/scherm-klok.webp" width="720" height="1091" loading="lazy" decoding="async"
                              alt="Het Tijd-vak: Tijd Reset rechtsboven, Min/helft 45 en Rust (min) 15, de knop 2e Helft · 45 min met Wissel, de gespeelde tijd per helft, de klok op 44:12 en de knop Onderbreking."
@@ -188,7 +189,8 @@
                     <p>Naast de speeltijd stel je de rusttijd in: <strong>Rust (min)</strong>, standaard 15 bij voetbal en 10 bij hockey, en bij kwarten ook <strong>Kwartpauze (min)</strong>, standaard 2. Met 0 krijg je geen herinnering.</p>
                     <p>Druk onder de klok op de rustknop, bijvoorbeeld <strong>Start Rust (15 min)</strong>. Bij kwarten komt na het 1e en het 3e kwart een kwartpauze (<strong>Start Kwartpauze (2 min)</strong>) en na het 2e kwart de rust. De klok stopt, de gespeelde tijd van die periode wordt vastgelegd en de rustduur gaat lopen.</p>
                     <p>Is de ingestelde tijd voorbij, dan staat er <strong>Rust voorbij</strong> (of <strong>Kwartpauze voorbij</strong>) en klinkt hetzelfde signaal als bij het einde van de speeltijd. De rust loopt door tot jij de volgende periode start.</p>
-                    <p>Na de rust druk je op <strong>Start 2e helft</strong> (of het volgende kwart). De rust stopt en de klok van de nieuwe periode begint meteen te lopen. De rustduur komt in het wedstrijdboek.</p>
+                    <p>Na de rust druk je op de grote knop <strong>Start 2e Helft</strong> (of het volgende kwart). De rust stopt en de klok van de nieuwe periode begint meteen te lopen. De rustduur komt in het wedstrijdboek.</p>
+                    <p>Rust per ongeluk gestart? Tik in de rustbalk op <strong>Rust per ongeluk? Verder met 1e Helft</strong>. Na een bevestiging loopt de klok verder vanaf de stand waarop je stopte, en deze rust telt niet mee. Bij een kwartpauze staat er <strong>Kwartpauze per ongeluk?</strong>.</p>
                 </div>
             </details>
 
@@ -197,14 +199,16 @@
                 <div>
                     <p>Druk je op de rustknop, de kwartpauze of <strong>Einde wedstrijd</strong> voordat de speeltijd van die periode om is, dan waarschuwt de app: <strong>"Het is nog te vroeg"</strong>. Je ziet hoeveel van de speeltijd er gespeeld is.</p>
                     <p>Kies <strong>Verder spelen</strong> als je je vergiste, of <strong>Toch rust</strong> (of <strong>Toch einde</strong>) als het klopt. Bij het einde kun je hier ook kiezen voor <strong>Wedstrijd gestaakt</strong>.</p>
+                    <p>Is de speeltijd wel om, dan start de rust direct. Bij het einde vraagt de app nog één keer <strong>"Einde wedstrijd?"</strong> (zie hieronder).</p>
                 </div>
             </details>
 
             <details class="faq">
                 <summary>Hoe sluit ik de wedstrijd af?</summary>
                 <div>
-                    <p>In de laatste helft of het laatste kwart verandert de rustknop in <strong>Einde wedstrijd</strong>. Als je daarop drukt, stopt de klok, komt de eindstand in het wedstrijdboek en wordt de wedstrijd <strong>automatisch bewaard</strong> onder Wedstrijden (tandwiel).</p>
-                    <p>Daarna opent meteen de <a href="#samenvatting">samenvatting</a>.</p>
+                    <p>In de laatste helft of het laatste kwart verandert de rustknop in <strong>Einde Wedstrijd (na 2e Helft)</strong>. De app vraagt altijd eerst <strong>"Einde wedstrijd?"</strong>, met <strong>Terug</strong> en <strong>Einde wedstrijd</strong>, want een einde kun je niet terugdraaien. Is de speeltijd nog niet om, dan zie je eerst "Het is nog te vroeg".</p>
+                    <p>Kies je <strong>Einde wedstrijd</strong>, dan stopt de klok, komt de eindstand in het wedstrijdboek en wordt de wedstrijd <strong>automatisch bewaard</strong> onder Wedstrijden (tandwiel). Daarna opent meteen de <a href="#samenvatting">samenvatting</a>.</p>
+                    <p>Na het einde liggen de teamnamen en de speeltijd vast. Tik je erop, dan vraagt de app of je een <a href="#nieuwe-wedstrijd">nieuwe wedstrijd</a> wilt beginnen. Een fout verbeteren doe je met <strong>Wedstrijd corrigeren</strong>.</p>
                 </div>
             </details>
 
@@ -212,23 +216,31 @@
                 <summary>Kan ik een wedstrijd staken?</summary>
                 <div>
                     <p>Ja. Kies onder het tandwiel <strong>Wedstrijd staken</strong>. Je kunt een reden invullen, bijvoorbeeld onweer of een blessure. Dat is optioneel.</p>
-                    <p>De klok stopt. Het moment en de reden komen in het wedstrijdboek, en de wedstrijd wordt bewaard als <strong>gestaakt</strong>, met de stand op dat moment.</p>
+                    <p>De klok stopt. Het moment en de reden komen in het wedstrijdboek, en de wedstrijd wordt bewaard als <strong>gestaakt</strong>, met de stand op dat moment. Daarna opent de <a href="#samenvatting">samenvatting</a>.</p>
                 </div>
             </details>
 
-            <details class="faq">
+            <details class="faq" id="nieuwe-wedstrijd">
                 <summary>Hoe begin ik een nieuwe wedstrijd?</summary>
                 <div>
-                    <p>Gebruik onderaan de knop <strong>Nieuwe wedstrijd</strong>. Die staat bewust ver van Start en Onderbreking. Staat er al iets in de wedstrijd, dan vraagt de app eerst: <strong>"Wedstrijd opslaan of verwijderen?"</strong></p>
+                    <p>Na Einde wedstrijd of een staking wordt de grote knop <strong>Nieuwe wedstrijd</strong>. Dezelfde knop staat ook onderaan, onder het wedstrijdboek, bewust ver van Start en Onderbreking. Beide openen het venster <strong>Nieuwe wedstrijd</strong>:</p>
                     <ul>
-                        <li><strong>Opslaan</strong>: de wedstrijd komt onder Wedstrijden en je begint opnieuw.</li>
+                        <li><strong>Zelfde instellingen</strong>: dezelfde sport, helften of kwarten, speeltijd en rusttijd. Teams, stand en wedstrijdboek zijn leeg.</li>
+                        <li><strong>Lege wedstrijd</strong>: alles terug naar de beginwaarden.</li>
+                        <li><strong>Terug</strong>: er verandert niets.</li>
+                    </ul>
+                    <p>De klok start niet vanzelf: hij staat op 00:00 en de grote knop op <strong>Start</strong>. De teamnamen zijn weer Thuis en Uit. Je team blijft in <a href="#mijn-team">Mijn team</a> staan; kies het opnieuw via de teamnaam. Een afgelopen of gestaakte wedstrijd staat al onder Wedstrijden.</p>
+                    <p>Is de wedstrijd nog bezig, dan vraagt de app eerst: <strong>"Wedstrijd opslaan of verwijderen?"</strong></p>
+                    <ul>
+                        <li><strong>Opslaan en nieuwe wedstrijd</strong>: de wedstrijd komt onder Wedstrijden.</li>
                         <li><strong>Verwijderen</strong>: de app vraagt nog een keer of je het zeker weet.</li>
                         <li><strong>Annuleren</strong>: alles blijft staan.</li>
                     </ul>
-                    <p>Dezelfde vraag krijg je als je na Einde wedstrijd of een staking opnieuw op <strong>Start</strong> drukt. Sta je in de 1e helft nog op 00:00 terwijl de wedstrijd al loopt, dan kun je ook kiezen voor <strong>Doorgaan met deze wedstrijd</strong>. Bij een lege wedstrijd komt er geen vraag. De klok telt vanaf je tik op Start, dus de vraag kost geen speeltijd.</p>
+                    <p>Daarna kies je in het venster Nieuwe wedstrijd. Pas na die keuze wordt er echt opgeslagen of verwijderd.</p>
+                    <p>Dezelfde vraag krijg je als je na <strong>Tijd Reset</strong> in de 1e helft weer op <strong>Start</strong> drukt. Dan kun je ook kiezen voor <strong>Doorgaan met deze wedstrijd</strong>. De klok telt vanaf je tik op Start (als je binnen 2 minuten kiest), dus de vraag kost geen speeltijd.</p>
                     <figure class="my-4 max-w-xs mx-auto">
-                        <img src="/assets/img/app/scherm-opslaan-verwijderen.webp" width="720" height="654" loading="lazy" decoding="async"
-                             alt="De vraag Wedstrijd opslaan of verwijderen? met de knoppen Opslaan, Verwijderen en Annuleren."
+                        <img src="/assets/img/app/scherm-nieuwe-wedstrijd.webp" width="720" height="768" loading="lazy" decoding="async"
+                             alt="Het venster Nieuwe wedstrijd na FC Voorbeeld 3 – 2 SV Demo: Zelfde instellingen (Voetbal, 2 helften van 45 min, rust 15 min), Lege wedstrijd en Terug."
                              class="w-full h-auto rounded-2xl border border-slate-700/50">
                     </figure>
                 </div>
@@ -239,6 +251,14 @@
                 <div>
                     <p>Het slotje vergrendelt het scherm tegen per ongeluk tikken, bijvoorbeeld in je broekzak. Klok, stand en wedstrijdboek blijven zichtbaar, maar knoppen reageren niet.</p>
                     <p>Ontgrendelen: houd de knop <strong>"Houd ingedrukt om te ontgrendelen"</strong> onderaan ongeveer <strong>1,5 seconde</strong> ingedrukt.</p>
+                </div>
+            </details>
+
+            <details class="faq" id="terugknop">
+                <summary><span>Wat doet de terugknop van Android?<span class="tag-android">Alleen Android-app (in test)</span></span></summary>
+                <div>
+                    <p>De terugknop sluit eerst het bovenste venster, zoals een keuze of de samenvatting. Een open doelpuntpaneel sluit hij zoals <strong>Klaar</strong>: het doelpunt blijft staan. Ben je aan het corrigeren, dan stopt hij het corrigeren.</p>
+                    <p>Loopt er een wedstrijd (ook in de rust of een onderbreking), dan gaat de app naar de achtergrond, net als met de thuisknop. Klok en fluitsignaal lopen door. Met het slotje aan doet de terugknop niets.</p>
                 </div>
             </details>
 
@@ -269,7 +289,7 @@
             <details class="faq">
                 <summary>Hoe houd ik de stand bij?</summary>
                 <div>
-                    <p>Tik op het pijltje omhoog boven de score van een team om een doelpunt toe te voegen. Met het pijltje omlaag haal je een doelpunt weg, bijvoorbeeld als je je vergist.</p>
+                    <p>Tik op het pijltje omhoog boven de score van een team om een doelpunt toe te voegen. Met het pijltje omlaag haal je een doelpunt weg, bijvoorbeeld als je je vergist. Tik je per ongeluk twee keer snel op hetzelfde pijltje, dan telt maar één doelpunt.</p>
                     <p>Met de schakelaar <strong>Doelpunt details toevoegen</strong> bij het scorebord kies je hoe een doelpunt werkt:</p>
                     <ul>
                         <li><strong>Uit:</strong> één tik is een gewoon doelpunt.</li>
@@ -350,6 +370,7 @@
                     <p>Onder het tandwiel → <strong>Mijn team</strong> sla je je eigen team op: de teamnaam, spelers en eventueel het seizoen, de fase en de klasse (kies eerst een fase; elke fase heeft een eigen klasse).</p>
                     <p>Per speler vul je een rugnummer, een naam of allebei in. Ook dat is optioneel. Rugnummers zijn per team uniek.</p>
                     <p>Bij een wedstrijd tik je op een teamnaam en kies je <strong>Kies uit Mijn teams</strong>. Bij doelpunten, kaarten en wissels kies je de speler dan uit de lijst, en een invaller voeg je direct toe.</p>
+                    <p>Na <a href="#nieuwe-wedstrijd">Nieuwe wedstrijd</a> is het team niet meer gekoppeld. Het blijft wel in Mijn team staan.</p>
                 </div>
             </details>
 
@@ -390,7 +411,7 @@
                 <div>
                     <p>Open de samenvatting (na afloop of onder Wedstrijden) en kies:</p>
                     <ul>
-                        <li><strong>Delen als afbeelding</strong> (de groene knop): de samenvatting als afbeelding, zonder knoppen en zonder wissels. Is de wedstrijd lang, dan worden het twee afbeeldingen ("Deel 2 van 2"). Je kiest zelf de app, bijvoorbeeld WhatsApp.</li>
+                        <li><strong>Delen als afbeelding</strong> (de groene knop): de samenvatting als afbeelding, zonder knoppen en zonder wissels. Is de wedstrijd lang, dan worden het meerdere afbeeldingen (bijvoorbeeld "Deel 2 van 2"). Je kiest zelf de app, bijvoorbeeld WhatsApp.</li>
                         <li><strong>Delen als tekst:</strong> dezelfde wedstrijd als tekstbericht.</li>
                     </ul>
                     <p>Bij Delen als afbeelding gaat standaard een korte tekst met een link naar match-tracker.nl mee, die bijvoorbeeld in WhatsApp als bijschrift verschijnt. De link is voor iedereen hetzelfde en bevat geen gegevens over jou of de wedstrijd. Je kunt de tekst vóór het versturen aanpassen of weghalen, of hem uitzetten met <strong>Link meesturen</strong> onder het tandwiel.</p>
@@ -511,7 +532,7 @@
 
             <div class="mt-12 bg-slate-900/50 border border-slate-800 rounded-2xl p-6 text-center">
                 <h2 class="text-lg font-semibold text-white mb-2">Staat je vraag er niet bij?</h2>
-                <p class="text-slate-400 mb-4">Mail ons, dan helpen we je verder.</p>
+                <p class="text-slate-400 mb-4">Mail ons, dan helpen we je verder. In de app kan het ook: kies onder het tandwiel <strong class="text-slate-300">Feedback sturen</strong>. Dan opent je eigen e-mailapp met een bericht waarin alleen de versie van de app staat.</p>
                 <a href="/contact/" class="inline-flex items-center justify-center gap-2 py-3 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold border border-slate-700 transition-all active:scale-95">
                     <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#envelope"></use></svg>
                     Contact
