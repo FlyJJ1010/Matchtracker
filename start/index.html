@@ -13,9 +13,11 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="stylesheet" href="/assets/css/site.css?v=7f44673168">
-    <script src="/assets/js/site.js?v=4ac5150d6d" defer></script>
+    <script src="/assets/js/site.js?v=ef95825f3a" defer></script>
     <!--
-    Teller (GoatCounter), ALLEEN op deze pagina: geen cookies, niets in de browser opgeslagen.
+    Teller (GoatCounter): geen cookies, niets in de browser opgeslagen. Hetzelfde script staat op /, /uitleg/,
+    /privacy/, /contact/ en (via de webapp-build) op /app/; niet op de 404-pagina.
+    Klikken op links met data-goatcounter-click (play-knop-start, webapp-knop-start) tellen als gebeurtenis.
     Het pad wordt "/start/?p=<code>" (of "/start/" zonder code), zodat het dashboard per code één regel toont.
     Andere parameters (bijv. fbclid) vallen weg; de code wordt beperkt tot a-z, 0-9 en "-" (max. 40 tekens).
     Bijbehorende tekst: privacy/index.html, "Meten op de website".
@@ -78,14 +80,14 @@
 
             <!-- ===== Standaard / zonder JavaScript ===== -->
             <div data-variant="default">
-                <a href="/app/" class="flex items-center justify-center gap-3 w-full min-h-[64px] py-4 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-brand-600 text-white font-bold text-xl shadow-lg border border-emerald-500/50 transition-all active:scale-95">
+                <a href="/app/" data-goatcounter-click="webapp-knop-start" data-goatcounter-title="Start: Open MatchTracker (zonder JavaScript)" class="flex items-center justify-center gap-3 w-full min-h-[64px] py-4 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-brand-600 text-white font-bold text-xl shadow-lg border border-emerald-500/50 transition-all active:scale-95">
                     Open MatchTracker
                 </a>
                 <noscript>
                     <p class="mt-4 text-sm text-slate-400 leading-relaxed">
                         Op iPhone of iPad: open MatchTracker in Safari, tik op <strong class="text-white">Delen</strong> en kies
                         <strong class="text-white">Zet op beginscherm</strong>. Zo blijven je wedstrijden betrouwbaar bewaard.
-                        De Android-app staat in <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" class="underline underline-offset-2 text-white">Google Play</a>.
+                        De Android-app staat in <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" data-goatcounter-click="play-knop-start" data-goatcounter-title="Start: link Google Play (zonder JavaScript)" class="underline underline-offset-2 text-white">Google Play</a>.
                     </p>
                 </noscript>
             </div>
@@ -93,7 +95,7 @@
             <!-- ===== iPhone / iPad ===== -->
             <div data-variant="ios" hidden>
                 <div class="flex flex-col gap-5">
-                    <a href="/app/" class="flex items-center justify-center gap-3 w-full min-h-[64px] py-4 px-4 rounded-2xl bg-gradient-to-r from-sky-600 to-blue-600 hover:from-sky-500 hover:to-blue-500 text-white font-bold text-xl shadow-lg shadow-sky-900/30 border border-sky-500/50 transition-all active:scale-95">
+                    <a href="/app/" data-goatcounter-click="webapp-knop-start" data-goatcounter-title="Start iPhone: Open MatchTracker" class="flex items-center justify-center gap-3 w-full min-h-[64px] py-4 px-4 rounded-2xl bg-gradient-to-r from-sky-600 to-blue-600 hover:from-sky-500 hover:to-blue-500 text-white font-bold text-xl shadow-lg shadow-sky-900/30 border border-sky-500/50 transition-all active:scale-95">
                         <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#apple"></use></svg>
                         Open MatchTracker
                     </a>
@@ -122,11 +124,11 @@
                 <!-- PLAY_LIVE = true (site.js): Play-knop als hoofdknop -->
                 <div data-play="live" hidden>
                     <div class="flex flex-col items-center gap-4">
-                        <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" class="flex items-center justify-center gap-3 w-full min-h-[64px] py-4 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-brand-600 hover:from-emerald-500 hover:to-brand-500 text-white font-bold text-xl shadow-lg shadow-emerald-900/30 border border-emerald-500/50 transition-all active:scale-95">
+                        <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" data-goatcounter-click="play-knop-start" data-goatcounter-title="Start Android: Download in Google Play" class="flex items-center justify-center gap-3 w-full min-h-[64px] py-4 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-brand-600 hover:from-emerald-500 hover:to-brand-500 text-white font-bold text-xl shadow-lg shadow-emerald-900/30 border border-emerald-500/50 transition-all active:scale-95">
                             <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#google-play"></use></svg>
                             Download in Google Play
                         </a>
-                        <a href="/app/" class="py-2 text-sm text-slate-400 underline underline-offset-2 hover:text-white">
+                        <a href="/app/" data-goatcounter-click="webapp-knop-start" data-goatcounter-title="Start Android: Open de webapp (link)" class="py-2 text-sm text-slate-400 underline underline-offset-2 hover:text-white">
                             Liever direct in de browser? Open de webapp
                         </a>
                     </div>
@@ -134,7 +136,7 @@
                 <!-- PLAY_LIVE = false: webapp als hoofdknop -->
                 <div data-play="soon" hidden>
                     <div class="flex flex-col gap-4">
-                        <a href="/app/" class="flex items-center justify-center gap-3 w-full min-h-[64px] py-4 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-brand-600 hover:from-emerald-500 hover:to-brand-500 text-white font-bold text-xl shadow-lg shadow-emerald-900/30 border border-emerald-500/50 transition-all active:scale-95">
+                        <a href="/app/" data-goatcounter-click="webapp-knop-start" data-goatcounter-title="Start Android: Open MatchTracker (Play nog niet live)" class="flex items-center justify-center gap-3 w-full min-h-[64px] py-4 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-brand-600 hover:from-emerald-500 hover:to-brand-500 text-white font-bold text-xl shadow-lg shadow-emerald-900/30 border border-emerald-500/50 transition-all active:scale-95">
                             <svg class="icon text-2xl" aria-hidden="true"><use href="/assets/icons.svg#mobile-screen"></use></svg>
                             Open MatchTracker
                         </a>
@@ -156,7 +158,7 @@
                         <div data-play="live" hidden class="flex-1">
                             <div class="h-full flex flex-col gap-4">
                                 <p class="text-sm text-slate-400 flex-1">Installeer de app op je Android-telefoon via Google Play.</p>
-                                <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" class="flex items-center justify-center gap-2 w-full min-h-[48px] py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-brand-600 text-white font-bold border border-emerald-500/50 transition-all active:scale-95">
+                                <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" data-goatcounter-click="play-knop-start" data-goatcounter-title="Start computer: Download in Google Play" class="flex items-center justify-center gap-2 w-full min-h-[48px] py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-brand-600 text-white font-bold border border-emerald-500/50 transition-all active:scale-95">
                                     Download in Google Play
                                 </a>
                             </div>
@@ -177,7 +179,7 @@
                         </h2>
                         <div class="flex-1 flex flex-col gap-4">
                             <p class="text-sm text-slate-400 flex-1">Gebruik MatchTracker als webapp. Op iPhone of iPad zet je hem via Safari op je beginscherm.</p>
-                            <a href="/app/" class="flex items-center justify-center gap-2 w-full min-h-[48px] py-3 px-4 rounded-xl bg-gradient-to-r from-sky-600 to-blue-600 text-white font-bold border border-sky-500/50 transition-all active:scale-95">
+                            <a href="/app/" data-goatcounter-click="webapp-knop-start" data-goatcounter-title="Start computer: Open de webapp" class="flex items-center justify-center gap-2 w-full min-h-[48px] py-3 px-4 rounded-xl bg-gradient-to-r from-sky-600 to-blue-600 text-white font-bold border border-sky-500/50 transition-all active:scale-95">
                                 Open de webapp
                             </a>
                         </div>

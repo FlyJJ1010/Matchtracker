@@ -1,4 +1,4 @@
-// match-tracker.nl – gedeelde scripts (geen tracking, geen advertenties).
+// match-tracker.nl – gedeelde scripts (geen advertenties; de bezoekersteller GoatCounter staat in de pagina's zelf).
 // Bewust eenvoudige syntaxis (ES5: geen ?., ??, replaceAll, arrow functions of NodeList.forEach), zodat
 // ook oudere browsers alles uitvoeren. Elk onderdeel staat apart in try/catch: een fout in één onderdeel
 // laat de rest van de pagina werken. Zonder script blijft de veilige standaard in de HTML staan.
@@ -49,6 +49,14 @@ function mtSetupStart() {
   fallback.hidden = true;
 }
 
+// Klik-teller (GoatCounter, script in de pagina zelf): count.js koppelt bij het laden alle elementen met
+// data-goatcounter-click. Komt er daarna een knop bij, dan hier opnieuw koppelen. Al gekoppelde knoppen
+// slaat count.js over, dus een klik telt nooit dubbel. Is count.js (nog) niet geladen, dan doet dit niets
+// en koppelt count.js de knop zelf zodra het geladen is.
+function mtBindClicks() {
+  if (window.goatcounter && typeof window.goatcounter.bind_events === 'function') window.goatcounter.bind_events();
+}
+
 // Homepage: knoppen per apparaat en de iPhone-uitleg.
 function mtSetupHome() {
   var btnAndroid = document.getElementById('btn-android');
@@ -57,15 +65,19 @@ function mtSetupHome() {
   var deviceTitle = document.getElementById('device-title');
   var iosInstructions = document.getElementById('ios-instructions');
 
-  if (PLAY_LIVE) {
+  if (PLAY_LIVE && btnAndroid.tagName !== 'A') {
     // Staat de knop in de HTML nog als "Binnenkort op Google Play", dan wordt hij hier een echte link.
+    // Is hij al een link, dan blijft hij staan (met zijn klik-teller, zie mtBindClicks).
     var link = document.createElement('a');
     link.href = PLAY_URL;
     link.id = 'btn-android';
     link.className = btnAndroid.className.replace('cursor-default select-none', 'transition-all active:scale-95');
     link.innerHTML = btnAndroid.innerHTML.replace('Binnenkort op Google Play', 'Download in Google Play');
+    link.setAttribute('data-goatcounter-click', 'play-knop-home');
+    link.setAttribute('data-goatcounter-title', 'Homepage: knop Download in Google Play');
     btnAndroid.parentNode.replaceChild(link, btnAndroid);
     btnAndroid = link;
+    mtBindClicks();
   }
 
   if (MT_DEVICE === 'android') {

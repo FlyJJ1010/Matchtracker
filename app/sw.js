@@ -1,7 +1,7 @@
 // MatchTracker service worker (scope /app/). Gegenereerd door _build/webapp/vite.web.config.mjs.
 // Bewaart de hele app offline, zodat hij zonder bereik start. Elke nieuwe build krijgt een
 // nieuw versienummer: dan wordt alles opnieuw opgehaald en de oude cache opgeruimd.
-const VERSION = '3.4.1-66f86e57ba';
+const VERSION = '3.4.1-f2f3485d36';
 const CACHE = `matchtracker-app-${VERSION}`;
 const PRECACHE = [
   "/app/assets/chakra-petch-latin-600-normal-DVQm9bgb.woff2",
@@ -79,8 +79,9 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  // Andere domeinen (o.a. advertenties van Google AdSense) nooit onderscheppen of cachen:
-  // die gaan rechtstreeks naar internet en mislukken offline, waarna de advertentieblokken dicht blijven.
+  // Andere domeinen (o.a. advertenties van Google AdSense en de teller van GoatCounter) nooit onderscheppen
+  // of cachen: die gaan rechtstreeks naar internet en mislukken offline, waarna de advertentieblokken dicht
+  // blijven en er niets geteld wordt. De app zelf wacht op geen van beide.
   if (url.origin !== self.location.origin) return;
 
   // De app zelf (/app/ of /app/index.html): altijd direct uit de cache, ook zonder bereik.

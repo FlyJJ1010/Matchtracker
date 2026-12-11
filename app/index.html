@@ -22,6 +22,31 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="MatchTracker">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <!-- Teller (GoatCounter): alleen het openen van de webapp. Zie privacy/index.html, "Meten op de website". -->
+    <script data-mt-goatcounter>
+      (function () {
+        try {
+          var code = '';
+          try {
+            var m = /[?&]p=([^&#]*)/.exec(location.search);
+            if (m) code = decodeURIComponent(m[1].replace(/\+/g, ' '));
+          } catch (e) { code = ''; }
+          code = code.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
+          window.goatcounter = {
+            no_events: true,
+            title: 'MatchTracker webapp',
+            path: function () { return code ? '/app/?p=' + code : '/app/'; }
+          };
+          if (navigator.onLine === false) return;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://gc.zgo.at/count.js';
+          s.setAttribute('data-goatcounter', 'https://match-tracker.goatcounter.com/count');
+          document.head.appendChild(s);
+        } catch (e) { /* teller is nooit nodig voor de app */ }
+      })();
+    </script>
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex justify-center items-start sm:py-4">
 

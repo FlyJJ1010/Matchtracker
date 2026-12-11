@@ -22,8 +22,29 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="stylesheet" href="/assets/css/site.css?v=7f44673168">
-    <script src="/assets/js/site.js?v=4ac5150d6d" defer></script>
+    <script src="/assets/js/site.js?v=ef95825f3a" defer></script>
     <!-- advertentie head --><!-- /advertentie head -->
+    <!--
+    Teller (GoatCounter), zelfde script als op /start/: geen cookies, niets in de browser opgeslagen.
+    Het pad wordt "/" of "/?p=<code>" (een vast pad, omdat count.js anders de canonical-link volgt
+    en de code weglaat). Andere parameters vallen weg; de code wordt beperkt tot a-z, 0-9 en "-" (max. 40 tekens).
+    Klikken op links met data-goatcounter-click tellen als gebeurtenis (zonder pad- of persoonsgegevens).
+    Bijbehorende tekst: privacy/index.html, "Meten op de website".
+    -->
+    <script>
+        window.goatcounter = {
+            path: function () {
+                var code = '';
+                try {
+                    var m = /[?&]p=([^&#]*)/.exec(location.search);
+                    if (m) code = decodeURIComponent(m[1].replace(/\+/g, ' '));
+                } catch (e) { code = ''; }
+                code = code.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
+                return code ? '/?p=' + code : '/';
+            }
+        };
+    </script>
+    <script data-goatcounter="https://match-tracker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body class="bg-slate-950 text-slate-300 font-sans antialiased overflow-x-hidden relative selection:bg-brand-500 selection:text-white">
 
@@ -96,12 +117,12 @@
 
                 <div class="flex flex-col gap-3">
                     <!-- Android: de app staat in Google Play (PLAY_LIVE = true in site.js). -->
-                    <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" id="btn-android" class="flex items-center justify-center gap-2 sm:gap-3 w-full py-4 px-3 sm:px-6 rounded-xl bg-gradient-to-r from-emerald-600 to-brand-600 text-white font-bold text-base sm:text-lg whitespace-nowrap shadow-lg shadow-emerald-900/20 border border-emerald-500/50 transition-all active:scale-95">
+                    <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" data-goatcounter-click="play-knop-home" data-goatcounter-title="Homepage: knop Download in Google Play" id="btn-android" class="flex items-center justify-center gap-2 sm:gap-3 w-full py-4 px-3 sm:px-6 rounded-xl bg-gradient-to-r from-emerald-600 to-brand-600 text-white font-bold text-base sm:text-lg whitespace-nowrap shadow-lg shadow-emerald-900/20 border border-emerald-500/50 transition-all active:scale-95">
                         <svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#google-play"></use></svg>
                         Download in Google Play
                     </a>
 
-                    <a href="/app/" id="btn-ios" class="flex items-center justify-center gap-2 sm:gap-3 w-full py-4 px-3 sm:px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-base sm:text-lg whitespace-nowrap shadow-lg transition-all active:scale-95 border border-slate-700">
+                    <a href="/app/" data-goatcounter-click="webapp-knop-home" data-goatcounter-title="Homepage: knop Open de iPhone-webapp" id="btn-ios" class="flex items-center justify-center gap-2 sm:gap-3 w-full py-4 px-3 sm:px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-base sm:text-lg whitespace-nowrap shadow-lg transition-all active:scale-95 border border-slate-700">
                         <svg class="icon text-xl" aria-hidden="true"><use href="/assets/icons.svg#apple"></use></svg>
                         Open de iPhone-webapp
                     </a>

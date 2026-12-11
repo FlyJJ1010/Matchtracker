@@ -20,8 +20,29 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="stylesheet" href="/assets/css/site.css?v=7f44673168">
-    <script src="/assets/js/site.js?v=4ac5150d6d" defer></script>
+    <script src="/assets/js/site.js?v=ef95825f3a" defer></script>
     <!-- advertentie head --><!-- /advertentie head -->
+    <!--
+    Teller (GoatCounter), zelfde script als op /start/: geen cookies, niets in de browser opgeslagen.
+    Het pad wordt "/uitleg/" of "/uitleg/?p=<code>" (een vast pad, omdat count.js anders de canonical-link volgt
+    en de code weglaat). Andere parameters vallen weg; de code wordt beperkt tot a-z, 0-9 en "-" (max. 40 tekens).
+    Klikken op links met data-goatcounter-click tellen als gebeurtenis (zonder pad- of persoonsgegevens).
+    Bijbehorende tekst: privacy/index.html, "Meten op de website".
+    -->
+    <script>
+        window.goatcounter = {
+            path: function () {
+                var code = '';
+                try {
+                    var m = /[?&]p=([^&#]*)/.exec(location.search);
+                    if (m) code = decodeURIComponent(m[1].replace(/\+/g, ' '));
+                } catch (e) { code = ''; }
+                code = code.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
+                return code ? '/uitleg/?p=' + code : '/uitleg/';
+            }
+        };
+    </script>
+    <script data-goatcounter="https://match-tracker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body class="bg-slate-950 text-slate-300 font-sans antialiased overflow-x-hidden relative min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
 
@@ -60,10 +81,10 @@
                 <h2 id="versies-titel" class="text-lg font-bold text-white mb-3">Twee versies</h2>
                 <ul class="space-y-3 text-slate-300 leading-relaxed">
                     <li>
-                        <strong class="text-white">Webapp</strong>: voor iPhone, iPad en elke browser, nu te gebruiken via <a href="/app/" class="text-brand-400 underline underline-offset-2">match-tracker.nl/app</a>.
+                        <strong class="text-white">Webapp</strong>: voor iPhone, iPad en elke browser, nu te gebruiken via <a href="/app/" data-goatcounter-click="webapp-knop-uitleg" data-goatcounter-title="Uitleg: link match-tracker.nl/app (versies)" class="text-brand-400 underline underline-offset-2">match-tracker.nl/app</a>.
                     </li>
                     <li>
-                        <strong class="text-white">Android-app</strong>: te downloaden in <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" class="text-brand-400 underline underline-offset-2">Google Play</a> (Nederland en België). De functies zijn in beide versies hetzelfde. Wat alleen in de Android-app zit, herken je aan dit label:<br>
+                        <strong class="text-white">Android-app</strong>: te downloaden in <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" data-goatcounter-click="play-knop-uitleg" data-goatcounter-title="Uitleg: link Google Play (versies)" class="text-brand-400 underline underline-offset-2">Google Play</a> (Nederland en België). De functies zijn in beide versies hetzelfde. Wat alleen in de Android-app zit, herken je aan dit label:<br>
                         <span class="tag-android">Alleen Android-app</span>
                     </li>
                 </ul>
@@ -481,7 +502,7 @@
 
             <div class="bg-sky-900/20 border border-sky-800/50 rounded-2xl p-5 text-sky-100 mb-4">
                 <ol class="list-decimal pl-5 space-y-1.5 text-sky-100">
-                    <li>Open <a href="/app/" class="underline underline-offset-2">match-tracker.nl/app</a> in <strong>Safari</strong>.</li>
+                    <li>Open <a href="/app/" data-goatcounter-click="webapp-knop-uitleg" data-goatcounter-title="Uitleg: link match-tracker.nl/app (iPhone)" class="underline underline-offset-2">match-tracker.nl/app</a> in <strong>Safari</strong>.</li>
                     <li>Tik op het <strong>Delen</strong>-icoon <svg class="icon mx-1" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-from-bracket"></use></svg> (onderin of bovenin het scherm).</li>
                     <li>Scrol omlaag en kies <strong>Zet op beginscherm</strong> <svg class="icon mx-1" aria-hidden="true"><use href="/assets/icons.svg#square-plus"></use></svg>.</li>
                     <li>Tik op <strong>Voeg toe</strong>. Open MatchTracker voortaan via het icoon op je beginscherm.</li>
@@ -507,7 +528,7 @@
             <details class="faq">
                 <summary>Ik heb een Android-telefoon. Kan ik de webapp ook gebruiken?</summary>
                 <div>
-                    <p>Ja, de webapp werkt ook op Android. Maar we raden de <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app">Android-app uit Google Play</a> aan.</p>
+                    <p>Ja, de webapp werkt ook op Android. Maar we raden de <a href="https://play.google.com/store/apps/details?id=nl.matchtracker.app" data-goatcounter-click="play-knop-uitleg" data-goatcounter-title="Uitleg: link Android-app uit Google Play (FAQ)">Android-app uit Google Play</a> aan.</p>
                     <p>De Android-app kan iets meer: een fluitsignaal en een herinnering na de rust bij een uitgeschakeld scherm, en met Pro meerdere teams en geen advertenties. Die functies hebben het label <span class="tag-android !mt-0">Alleen Android-app</span>.</p>
                 </div>
             </details>
