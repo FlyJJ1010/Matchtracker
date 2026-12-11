@@ -162,6 +162,40 @@ const PWA_HEAD = `
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
 `;
 
+// Teller (GoatCounter), zelfde script en eindpunt als op de website. In de webapp telt hij ALLEEN dat de
+// pagina is geopend: pad altijd "/app/" (plus een eventuele code ?p=<code>), titel vast, geen klik-events
+// (no_events) en nooit wedstrijd-, team- of spelgegevens. Het script wordt alleen toegevoegd als de browser
+// online is (offline dus geen verzoek en geen foutmelding) en laadt async: de app wacht er nooit op.
+// De service worker (sw.template.js) laat andere domeinen met rust, dus count.js wordt niet gecachet.
+// Ingevoegd hier (vóór de vingerafdruk van sw.js), gecontroleerd door build-webapp.mjs.
+const GOATCOUNTER_MARK = 'data-mt-goatcounter';
+const GOATCOUNTER_HEAD = `
+    <!-- Teller (GoatCounter): alleen het openen van de webapp. Zie privacy/index.html, "Meten op de website". -->
+    <script ${GOATCOUNTER_MARK}>
+      (function () {
+        try {
+          var code = '';
+          try {
+            var m = /[?&]p=([^&#]*)/.exec(location.search);
+            if (m) code = decodeURIComponent(m[1].replace(/\\+/g, ' '));
+          } catch (e) { code = ''; }
+          code = code.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
+          window.goatcounter = {
+            no_events: true,
+            title: 'MatchTracker webapp',
+            path: function () { return code ? '/app/?p=' + code : '/app/'; }
+          };
+          if (navigator.onLine === false) return;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://gc.zgo.at/count.js';
+          s.setAttribute('data-goatcounter', 'https://match-tracker.goatcounter.com/count');
+          document.head.appendChild(s);
+        } catch (e) { /* teller is nooit nodig voor de app */ }
+      })();
+    </script>
+`;
+
 function walk(dir) {
   return readdirSync(dir).flatMap((n) => {
     const p = join(dir, n);
@@ -186,7 +220,7 @@ function pwaPlugin() {
     // Na de verwerking door Vite, zodat deze absolute site-paden ongewijzigd blijven.
     transformIndexHtml: {
       order: 'post',
-      handler: (html) => mustReplace(html, '</head>', `${PWA_HEAD}</head>`, '</head>'),
+      handler: (html) => mustReplace(html, '</head>', `${PWA_HEAD}${GOATCOUNTER_HEAD}</head>`, '</head>'),
     },
     closeBundle() {
       if (failed || !existsSync(join(outDir, 'index.html'))) return;
